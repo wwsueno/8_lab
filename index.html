@@ -1,26 +1,82 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"
-    name="descriptoin" Найдите своего создателя медиа-контента: дизайн, клипмейкинг, копирайт. 
-    Войдите по логину и паролю или создайте аккаунт.>
-    <meta name="google-site-verification" content="9wyp4lv0JEp6tW5l6EUkj_gLig_-zLnt3p_uFF9DBBc" />
-    <title>Войти на сайт поиска создателей и редакторов медиа-контента</title>
-    <link rel="stylesheet" href="css/auth.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Найдите своего создателя медиа-контента.">
+  <title>Творители — найдите своего креатора</title>
+  <link rel="stylesheet" href="css/index.css">
 </head>
-<body class="auth-page">
-    <main class="auth-card login-card">
-        <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
-        <h1>Войти по логину</h1>
-        <form action="portfolio.html" method="get">
-            <label for="login">Логин</label>
-            <input type="text" id="login" name="login" placeholder="Введите логин" required>
-            <label for="login-password">Пароль</label>
-            <input type="password" id="login-password" name="password" placeholder="Введите пароль" required>
-            <button type="submit">Войти</button>
-        </form>
-        <p class="switch-text">Ещё нет аккаунта? <a href="registration.html">Зарегистрироваться</a></p>
-    </main>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">ТВОРИТЕЛИ<span>.</span></a>
+    <nav>
+      <a href="#creators">Креаторы</a>
+      <a href="article.html">О профессии</a>
+      <a href="registration.html">Регистрация</a>
+    </nav>
+    <a class="top-link" href="login.html">Войти</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ПЛОЩАДКА ДЛЯ ТВОРЧЕСКИХ ЛЮДЕЙ</p>
+        <h1>Мы показываем творчество,<br><em>найдите своего творителя.</em></h1>
+        <p>Здесь встречаются идеи, талант и люди, которым нужен хороший контент.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#creators">Найти креатора</a>
+          <a class="text-link" href="registration.html">Стать частью сайта ↗</a>
+        </div>
+      </div>
+      <span class="hero-caption">IDEAS INTO STORIES · 2026</span>
+    </section>
+
+    <section class="creators-section" id="creators">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ЛЮДИ И ИХ РАБОТЫ</p>
+          <h2>Выберите своего<br><em>творителя.</em></h2>
+        </div>
+        <p class="section-note">Листайте карточки и переходите в портфолио понравившегося автора.</p>
+      </div>
+
+      <div class="creator-track">
+        <a class="creator-card" href="portfolio.html">
+          <img src="images/photo.png" alt="Виктория Лизякина">
+          <span class="creator-overlay"><strong>Виктория Лизякина</strong><small>Клипмейкер · Видеограф</small></span>
+        </a>
+        <!-- Добавляйте новые карточки по этому примеру. Пока они ведут на существующее портфолио. -->
+        <a class="creator-card creator-placeholder" href="portfolio.html">
+          <img src="images/photo.png" alt="Фото креатора">
+          <span class="creator-overlay"><strong>Имя креатора</strong><small>Дизайнер · Автор</small></span>
+        </a>
+        <a class="creator-card creator-placeholder" href="portfolio.html">
+          <img src="images/photo.png" alt="Фото креатора">
+          <span class="creator-overlay"><strong>Имя креатора</strong><small>Фотограф · Видеограф</small></span>
+        </a>
+        <a class="creator-card creator-placeholder" href="portfolio.html">
+          <img src="images/photo.png" alt="Фото креатора">
+          <span class="creator-overlay"><strong>Имя креатора</strong><small>Контентмейкер</small></span>
+        </a>
+      </div>
+      <p class="hint">Карточки-заготовки можно заменить: укажите имя, профессию и путь к аватарке.</p>
+    </section>
+
+    <section class="join-strip">
+      <div>
+        <p class="eyebrow">ВАШЕ ТВОРЧЕСТВО ЗАСЛУЖИВАЕТ ВНИМАНИЯ</p>
+        <h2>Создаёте контент?<br><em>Расскажите о себе.</em></h2>
+      </div>
+      <a class="button button-green" href="registration.html">Зарегистрироваться ↗</a>
+    </section>
+
+    <section class="bottom-links">
+      <a href="article.html"><span>01</span> Кто такой клипмейкер? ↗</a>
+      <a href="portfolio.html"><span>02</span> Портфолио Виктории ↗</a>
+    </section>
+  </main>
+  <footer><span>© 2026 ТВОРИТЕЛИ</span><span>ПЛОЩАДКА ДЛЯ КРЕАТИВНЫХ ЛЮДЕЙ</span></footer>
 </body>
 </html>
